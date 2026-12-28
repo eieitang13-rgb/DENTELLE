@@ -1,0 +1,6 @@
+{
+  "name": "DENTELLE",
+  "description": "ร้านเครื่องแต่งกายหญิงแนวสตรีทแวร์แต่งลูกไม้ พร้อมระบบตะกร้าสินค้า การชำระเงินออนไลน์ ระบบสมาชิก และระบบแอดมิน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
